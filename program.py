@@ -4,3 +4,23 @@
 # Program to help users manage their personal finances by tracking income, expenses, and savings goals.
 
 accounts = {"checking": 0, "savings": 0, "investments": 0}
+
+def menu():
+    print("Welcome to the personal financial calculator! ")
+    print("Enter an option from the menu to proceed")
+    print("1. View balance")
+    choice = int(input("Enter choice: "))
+    if choice == 1:
+        view_balance()
+    else:
+        print("no other option(s) available right now")
+
+
+def view_balance():
+    print(accounts)
+
+
+menu()
+
+
+
