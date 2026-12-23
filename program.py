@@ -11,6 +11,7 @@ def menu():
         print("Enter an option from the menu to proceed")
         print("1. View balance")
         print("2. Exit")
+        print("3. Update Accounts")
         try:
             choice = int(input("Enter choice: "))
             if choice == 1:
@@ -18,6 +19,8 @@ def menu():
             elif choice == 2:
                 print("Goodbye")
                 break
+            elif choice == 3:
+                update_account()
             else:
                 print("no other option(s) available right now")
         except ValueError:
@@ -26,6 +29,19 @@ def menu():
 
 def view_balance():
     print(accounts)
+
+def update_account():
+    print("Select account to update")
+    print("1. checking")
+    print("2. savings")
+    print("3. investments")
+    choice = input("Enter choice: ")
+    if choice == "1":
+        try:
+            amount = float(input("Enter amount(enter - to subtract): "))
+            accounts["checking"] += amount
+        except ValueError:
+            print("Please enter a valid number")
 
 
 menu()
