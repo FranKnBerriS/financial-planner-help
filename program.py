@@ -7,16 +7,17 @@ accounts = {"checking": 0, "savings": 0, "investments": 0}
 
 def menu():
     print("Welcome to the personal financial calculator! ")
-    print("Enter an option from the menu to proceed")
-    print("1. View balance")
-    try:
-        choice = int(input("Enter choice: "))
-        if choice == 1:
-            view_balance()
-        else:
-            print("no other option(s) available right now")
-    except ValueError as error:
-        print(error)
+    while True:
+        print("Enter an option from the menu to proceed")
+        print("1. View balance")
+        try:
+            choice = int(input("Enter choice: "))
+            if choice == 1:
+                view_balance()
+            else:
+                print("no other option(s) available right now")
+        except ValueError as error:
+            print(error)
 
 
 def view_balance():
