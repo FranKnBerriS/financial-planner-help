@@ -10,10 +10,14 @@ def menu():
     while True:
         print("Enter an option from the menu to proceed")
         print("1. View balance")
+        print("2. Exit")
         try:
             choice = int(input("Enter choice: "))
             if choice == 1:
                 view_balance()
+            elif choice == 2:
+                print("Goodbye")
+                break
             else:
                 print("no other option(s) available right now")
         except ValueError:
