@@ -16,8 +16,8 @@ def menu():
                 view_balance()
             else:
                 print("no other option(s) available right now")
-        except ValueError as error:
-            print(error)
+        except ValueError:
+            print("Please enter valid number")
 
 
 def view_balance():
