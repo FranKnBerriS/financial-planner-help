@@ -5,7 +5,7 @@
 
 accounts = {"checking": 0, "savings": 0, "investments": 0}
 
-def menu():
+def menu():                                                                  # Main menu loop
     print("Welcome to the personal financial calculator! ")
     while True:
         print("Enter an option from the menu to proceed")
@@ -27,21 +27,26 @@ def menu():
             print("Please enter valid number")
 
 
-def view_balance():
+def view_balance():                         # View all balances
     print(accounts)
 
-def update_account():
+def update_account():                        # adding/subtract from account balance
     print("Select account to update")
     print("1. checking")
     print("2. savings")
     print("3. investments")
     choice = input("Enter choice: ")
     if choice == "1":
-        try:
-            amount = float(input("Enter amount(enter - to subtract): "))
-            accounts["checking"] += amount
-        except ValueError:
-            print("Please enter a valid number")
+        account = "checking"
+    elif choice == "2":
+        account = "savings"
+    else:
+        account = "investments"
+    try:
+        amount = float(input("Enter amount(enter - to subtract): "))
+        accounts[account] += amount
+    except ValueError:
+        print("Please enter a valid number")
 
 
 menu()
