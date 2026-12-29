@@ -45,6 +45,7 @@ def update_account():                        # adding/subtract from account bala
     try:
         amount = float(input("Enter amount(enter - to subtract): "))
         accounts[account] += amount
+        print(f"Updated {account}, New Balance: ${accounts[account]}")
     except ValueError:
         print("Please enter a valid number")
 
