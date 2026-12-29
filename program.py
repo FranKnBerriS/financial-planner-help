@@ -49,6 +49,14 @@ def update_account():                        # adding/subtract from account bala
     except ValueError:
         print("Please enter a valid number")
 
+# def add_expense():
+#     name = input("Name the expense: ")
+
+#     try:
+#         amount = float(input("Enter amount: "))
+#     except ValueError:
+#         print("Please enter valid amount")
+
 
 menu()
 
